@@ -1,0 +1,20 @@
+{
+  "name": "trio",
+  "package": "trio",
+  "version": "1.0.0",
+  "title": "مكتبة trio — البرمجة غير المتزامنة للغة APL",
+  "description": "البرمجة غير المتزامنة. كلمات عربية للغة APL تلف حزمة trio.",
+  "entry": "trio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "trio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "trio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-trio"
+}
